@@ -1,0 +1,45 @@
+{
+  "version": "1.0.0",
+  "trained_at": "2026-12-22T07:06:03.363732+00:00",
+  "data_path": "data/tickets.csv",
+  "test_split_path": "data/test_split.csv",
+  "splits": {
+    "total": 1200,
+    "train": 840,
+    "val": 180,
+    "test": 180
+  },
+  "team_distribution": {
+    "billing": 324,
+    "bugs": 266,
+    "auth": 222,
+    "shipping": 197,
+    "account": 185,
+    "other": 6
+  },
+  "priority_distribution": {
+    "medium": 430,
+    "low": 305,
+    "high": 303,
+    "urgent": 162
+  },
+  "validation_metrics": {
+    "team_macro_f1": 0.7353,
+    "priority_macro_f1": 0.9456,
+    "urgent_recall": 0.92
+  },
+  "confidence_threshold": 0.7,
+  "feature_config": {
+    "word_ngram_range": [
+      1,
+      2
+    ],
+    "char_ngram_range": [
+      3,
+      5
+    ],
+    "use_metadata": false,
+    "min_class_count": 10,
+    "calibrated": true
+  }
+}

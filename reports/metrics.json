@@ -1,0 +1,398 @@
+{
+  "evaluated_at": "2026-12-22T07:06:07.520597+00:00",
+  "model_version": "1.0.0",
+  "confidence_threshold": 0.7,
+  "test_size": 180,
+  "team": {
+    "macro_f1": 0.7845,
+    "per_class": [
+      {
+        "class": "account",
+        "precision": 0.9286,
+        "recall": 0.963,
+        "f1": 0.9455,
+        "support": 27
+      },
+      {
+        "class": "auth",
+        "precision": 0.9333,
+        "recall": 0.8485,
+        "f1": 0.8889,
+        "support": 33
+      },
+      {
+        "class": "billing",
+        "precision": 0.9038,
+        "recall": 0.9592,
+        "f1": 0.9307,
+        "support": 49
+      },
+      {
+        "class": "bugs",
+        "precision": 0.975,
+        "recall": 0.975,
+        "f1": 0.975,
+        "support": 40
+      },
+      {
+        "class": "other",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 1
+      },
+      {
+        "class": "shipping",
+        "precision": 0.9667,
+        "recall": 0.9667,
+        "f1": 0.9667,
+        "support": 30
+      }
+    ]
+  },
+  "priority": {
+    "macro_f1": 0.9281,
+    "per_class": [
+      {
+        "class": "high",
+        "precision": 0.913,
+        "recall": 0.913,
+        "f1": 0.913,
+        "support": 46
+      },
+      {
+        "class": "low",
+        "precision": 0.9362,
+        "recall": 0.9778,
+        "f1": 0.9565,
+        "support": 45
+      },
+      {
+        "class": "medium",
+        "precision": 0.9375,
+        "recall": 0.9524,
+        "f1": 0.9449,
+        "support": 63
+      },
+      {
+        "class": "urgent",
+        "precision": 0.9565,
+        "recall": 0.8462,
+        "f1": 0.898,
+        "support": 26
+      }
+    ]
+  },
+  "urgent_metrics": {
+    "class": "urgent",
+    "precision": 0.9565,
+    "recall": 0.8462,
+    "f1": 0.898,
+    "support": 26
+  },
+  "calibration": {
+    "team": {
+      "ece": 0.0488,
+      "brier_score": 0.1225,
+      "bins": [
+        {
+          "bin": "[0.0, 0.1)",
+          "count": 0,
+          "avg_confidence": 0.0,
+          "empirical_accuracy": 0.0
+        },
+        {
+          "bin": "[0.1, 0.2)",
+          "count": 0,
+          "avg_confidence": 0.0,
+          "empirical_accuracy": 0.0
+        },
+        {
+          "bin": "[0.2, 0.3)",
+          "count": 0,
+          "avg_confidence": 0.0,
+          "empirical_accuracy": 0.0
+        },
+        {
+          "bin": "[0.3, 0.4)",
+          "count": 0,
+          "avg_confidence": 0.0,
+          "empirical_accuracy": 0.0
+        },
+        {
+          "bin": "[0.4, 0.5)",
+          "count": 1,
+          "avg_confidence": 0.4105,
+          "empirical_accuracy": 0.0
+        },
+        {
+          "bin": "[0.5, 0.6)",
+          "count": 4,
+          "avg_confidence": 0.5636,
+          "empirical_accuracy": 0.5
+        },
+        {
+          "bin": "[0.6, 0.7)",
+          "count": 3,
+          "avg_confidence": 0.6871,
+          "empirical_accuracy": 1.0
+        },
+        {
+          "bin": "[0.7, 0.8)",
+          "count": 5,
+          "avg_confidence": 0.7765,
+          "empirical_accuracy": 1.0
+        },
+        {
+          "bin": "[0.8, 0.9)",
+          "count": 44,
+          "avg_confidence": 0.8676,
+          "empirical_accuracy": 0.9545
+        },
+        {
+          "bin": "[0.9, 1.0]",
+          "count": 123,
+          "avg_confidence": 0.933,
+          "empirical_accuracy": 0.9512
+        }
+      ]
+    },
+    "priority": {
+      "ece": 0.0689,
+      "brier_score": 0.1174,
+      "bins": [
+        {
+          "bin": "[0.0, 0.1)",
+          "count": 0,
+          "avg_confidence": 0.0,
+          "empirical_accuracy": 0.0
+        },
+        {
+          "bin": "[0.1, 0.2)",
+          "count": 0,
+          "avg_confidence": 0.0,
+          "empirical_accuracy": 0.0
+        },
+        {
+          "bin": "[0.2, 0.3)",
+          "count": 0,
+          "avg_confidence": 0.0,
+          "empirical_accuracy": 0.0
+        },
+        {
+          "bin": "[0.3, 0.4)",
+          "count": 2,
+          "avg_confidence": 0.3429,
+          "empirical_accuracy": 0.5
+        },
+        {
+          "bin": "[0.4, 0.5)",
+          "count": 3,
+          "avg_confidence": 0.4637,
+          "empirical_accuracy": 0.0
+        },
+        {
+          "bin": "[0.5, 0.6)",
+          "count": 0,
+          "avg_confidence": 0.0,
+          "empirical_accuracy": 0.0
+        },
+        {
+          "bin": "[0.6, 0.7)",
+          "count": 9,
+          "avg_confidence": 0.6456,
+          "empirical_accuracy": 0.8889
+        },
+        {
+          "bin": "[0.7, 0.8)",
+          "count": 10,
+          "avg_confidence": 0.7511,
+          "empirical_accuracy": 0.8
+        },
+        {
+          "bin": "[0.8, 0.9)",
+          "count": 39,
+          "avg_confidence": 0.8689,
+          "empirical_accuracy": 0.9487
+        },
+        {
+          "bin": "[0.9, 1.0]",
+          "count": 117,
+          "avg_confidence": 0.9324,
+          "empirical_accuracy": 0.9744
+        }
+      ]
+    }
+  },
+  "coverage_accuracy_curve": [
+    {
+      "threshold": 0.4,
+      "auto_route_count": 155,
+      "auto_route_coverage": 0.8611,
+      "human_review_rate": 0.1389,
+      "auto_route_team_acc": 0.9355,
+      "auto_route_priority_acc": 0.9355
+    },
+    {
+      "threshold": 0.5,
+      "auto_route_count": 152,
+      "auto_route_coverage": 0.8444,
+      "human_review_rate": 0.1556,
+      "auto_route_team_acc": 0.9342,
+      "auto_route_priority_acc": 0.9539
+    },
+    {
+      "threshold": 0.6,
+      "auto_route_count": 148,
+      "auto_route_coverage": 0.8222,
+      "human_review_rate": 0.1778,
+      "auto_route_team_acc": 0.9459,
+      "auto_route_priority_acc": 0.9595
+    },
+    {
+      "threshold": 0.7,
+      "auto_route_count": 142,
+      "auto_route_coverage": 0.7889,
+      "human_review_rate": 0.2111,
+      "auto_route_team_acc": 0.9437,
+      "auto_route_priority_acc": 0.9648
+    },
+    {
+      "threshold": 0.75,
+      "auto_route_count": 139,
+      "auto_route_coverage": 0.7722,
+      "human_review_rate": 0.2278,
+      "auto_route_team_acc": 0.9424,
+      "auto_route_priority_acc": 0.964
+    },
+    {
+      "threshold": 0.8,
+      "auto_route_count": 137,
+      "auto_route_coverage": 0.7611,
+      "human_review_rate": 0.2389,
+      "auto_route_team_acc": 0.9416,
+      "auto_route_priority_acc": 0.9635
+    },
+    {
+      "threshold": 0.85,
+      "auto_route_count": 123,
+      "auto_route_coverage": 0.6833,
+      "human_review_rate": 0.3167,
+      "auto_route_team_acc": 0.935,
+      "auto_route_priority_acc": 0.9675
+    },
+    {
+      "threshold": 0.9,
+      "auto_route_count": 78,
+      "auto_route_coverage": 0.4333,
+      "human_review_rate": 0.5667,
+      "auto_route_team_acc": 0.9359,
+      "auto_route_priority_acc": 0.9744
+    },
+    {
+      "threshold": 0.95,
+      "auto_route_count": 1,
+      "auto_route_coverage": 0.0056,
+      "human_review_rate": 0.9944,
+      "auto_route_team_acc": 1.0,
+      "auto_route_priority_acc": 1.0
+    }
+  ],
+  "latency_ms": {
+    "p50": 14.65,
+    "p95": 16.19,
+    "p99": 16.53
+  },
+  "failure_examples": [
+    {
+      "ticket_id": "T-1095",
+      "masked_snippet": "Double charged thousands of dollars - urgent refund \u2014 Our finance department needs an updated receipt for [ORDER_ID]. Reference ticket [TICKET_ID] if helpful. Call me at +[PHONE].",
+      "true_team": "billing",
+      "pred_team": "billing",
+      "true_priority": "urgent",
+      "pred_priority": "high",
+      "confidence": 0.4662,
+      "needs_review": true,
+      "top_terms": [
+        "refund",
+        "urgent",
+        "charged",
+        "receipt",
+        "reference"
+      ],
+      "diagnosis": "Urgent priority under-predicted"
+    },
+    {
+      "ticket_id": "T-1578",
+      "masked_snippet": "Double charged thousands of dollars - urgent refund \u2014 Our finance department needs an updated receipt for [ORDER_ID]. Reference ticket [TICKET_ID] if helpful. Call me at +[PHONE].",
+      "true_team": "billing",
+      "pred_team": "billing",
+      "true_priority": "urgent",
+      "pred_priority": "high",
+      "confidence": 0.4662,
+      "needs_review": true,
+      "top_terms": [
+        "refund",
+        "urgent",
+        "charged",
+        "receipt",
+        "reference"
+      ],
+      "diagnosis": "Urgent priority under-predicted"
+    },
+    {
+      "ticket_id": "T-2030",
+      "masked_snippet": "Double charged thousands of dollars - urgent refund \u2014 I switched plans mid-cycle and the proration looks wrong. Can you review billing history for [EMAIL] and [TICKET_ID]?",
+      "true_team": "billing",
+      "pred_team": "billing",
+      "true_priority": "urgent",
+      "pred_priority": "high",
+      "confidence": 0.4587,
+      "needs_review": true,
+      "top_terms": [
+        "refund",
+        "urgent",
+        "charged",
+        "billing",
+        "can"
+      ],
+      "diagnosis": "Urgent priority under-predicted"
+    },
+    {
+      "ticket_id": "T-1419",
+      "masked_snippet": "Wrong high-value pallet shipped to wrong city \u2014 Two units were missing from the box when it arrived today. Packing ticket references [TICKET_ID].",
+      "true_team": "shipping",
+      "pred_team": "shipping",
+      "true_priority": "urgent",
+      "pred_priority": "high",
+      "confidence": 0.3031,
+      "needs_review": true,
+      "top_terms": [
+        "to wrong",
+        "missing",
+        "shipped",
+        "wrong",
+        "box"
+      ],
+      "diagnosis": "Urgent priority under-predicted"
+    },
+    {
+      "ticket_id": "T-1109",
+      "masked_snippet": "Where can I download last quarter's receipt? \u2014 Hi team, I see two pending charges for $1149.50 on card [CARD]. Please check [ORDER_ID] and reply to [EMAIL].",
+      "true_team": "billing",
+      "pred_team": "billing",
+      "true_priority": "medium",
+      "pred_priority": "low",
+      "confidence": 0.9367,
+      "needs_review": false,
+      "top_terms": [
+        "card",
+        "receipt",
+        "can",
+        "can download",
+        "download"
+      ],
+      "diagnosis": "High-confidence priority mismatch"
+    }
+  ]
+}

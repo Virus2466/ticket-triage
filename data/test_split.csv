@@ -1,0 +1,181 @@
+ticket_id,subject,body,channel,plan_tier,team,priority
+T-1717,Password reset email not arriving,Our Okta SSO integration stopped redirecting users. Error mentions invalid audience claim for TICKET-75927.,web,enterprise,auth,medium
+T-1279,How to change workspace display name,Please close the duplicate account associated with alex.196@northwind.com and retain our main profile history.,mobile,pro,account,low
+T-1643,Updating VAT number on future invoices,Please refund the duplicate fee from ORD-819593. We already paid via ACH and I can share the confirmation on +1-723-438-8590.,email,free,billing,low
+T-1209,Where can I download last quarter's receipt?,"Hi team, I see two pending charges for $1678.99 on card 4242-1917-4586-7427. Please check #256989 and reply to alex.861@mail.test.",email,free,billing,low
+T-1911,Setting up session timeout preferences,I am completely locked out of my pro account after three 2FA retries. Please verify my identity via (362) 660-4703.,mobile,pro,shipping,low
+T-1964,CSV export drops accented characters,Since the latest deploy our production workflow is broken. Related order #895292 fails to update status.,email,pro,bugs,medium
+T-1685,Updating VAT number on future invoices,I switched plans mid-cycle and the proration looks wrong. Can you review billing history for jamie.996@acme.io and TICKET-51432?,email,free,billing,low
+T-1095,Double charged thousands of dollars - urgent refund,Our finance department needs an updated receipt for ORD-655552. Reference ticket T-7999 if helpful. Call me at +91 95368 62183.,web,pro,billing,urgent
+T-1587,Question about transferring project ownership,Please update the primary account email from casey.405@mail.test to our new shared inbox and keep T-5395 linked.,web,pro,account,low
+T-1335,Mobile app freezes when uploading attachments,The mobile app throws a 500 error whenever I attach a screenshot. Repro account is jordan.221@globex.co.,web,free,bugs,high
+T-1557,Do you support PO box delivery addresses?,The outer carton was crushed and items inside are unusable. I need a replacement shipped urgently for ORD-676151.,chat,pro,shipping,low
+T-1812,Order ORD-740375 delivered to wrong address,"Before dispatch, please update the recipient email to chris.950@northwind.com and confirm the express tracking link.",email,free,shipping,high
+T-1920,Duplicate subscription charge this month,Please refund the duplicate fee from #971549. We already paid via ACH and I can share the confirmation on +1-967-297-8615.,chat,free,billing,high
+T-1963,Question about SSO configuration options,When I send requests with sk_fake_xS4I49iQqdWwQ7uXrATweidz I immediately get HTTP 401. This started right after rotating credentials for alex.698@example.org.,web,free,auth,low
+T-1292,Feature question: keyboard shortcut for search,Since the latest deploy our production workflow is broken. Related order ORD-170674 fails to update status.,email,enterprise,bugs,low
+T-1140,Tracking number has not updated in 3 days,Two units were missing from the box when it arrived today. Packing ticket references TICKET-9665.,web,pro,shipping,medium
+T-1493,Need invoice copy for order ORD-376659,Please refund the duplicate fee from ORD-376659. We already paid via ACH and I can share the confirmation on +91 90228 87822.,mobile,pro,billing,medium
+T-1445,Password complexity requirements documentation,Reset emails sent to chris.787@northwind.com never arrive even in spam. I tried from both web and mobile apps.,email,enterprise,auth,low
+T-2122,Quick question,Is this the right place to ask about my recent order ORD-657292? Thanks!,email,pro,shipping,low
+T-2045,Promo code did not apply at checkout,"Hi team, I see two pending charges for $1674.99 on card 4242-2415-2393-1513. Please check #947768 and reply to riley.284@contoso.net.",email,pro,billing,medium
+T-1928,Webhook retry payload has stale timestamp,The mobile app throws a 500 error whenever I attach a screenshot. Repro account is jordan.859@contoso.net.,chat,enterprise,bugs,medium
+T-2186,Need help please,"Hi, I ran into an issue earlier and could not finish what I was doing. Email me at devon.514@contoso.net.",chat,enterprise,account,medium
+T-1304,Updating VAT number on future invoices,"Hi team, I see two pending charges for $2032.00 on card 4242-9064-1385-7798. Please check ORD-765143 and reply to devon.340@globex.co.",email,enterprise,billing,low
+T-1871,Question about international shipping regions,The outer carton was crushed and items inside are unusable. I need a replacement shipped urgently for ORD-536699.,email,enterprise,shipping,low
+T-1381,Charged twice on my credit card for #456428,"Hi team, I see two pending charges for $294.99 on card 4242-3966-8404-8015. Please check #456428 and reply to chris.511@globex.co.",mobile,free,billing,high
+T-1148,Can we add a secondary notification email?,A former contractor still appears as workspace admin. Please remove access right away and confirm via +91 98186 18444.,chat,enterprise,account,low
+T-1291,Duplicate subscription charge this month,Our finance department needs an updated receipt for #849756. Reference ticket TICKET-53193 if helpful. Call me at +1-783-467-2777.,email,pro,billing,high
+T-1582,500 internal server error on analytics endpoint,"Every time I click Export CSV on TICKET-12583, the tab crashes with an unhandled TypeError. Console logs mention token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIn0.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c.",web,free,bugs,high
+T-1855,Card update failed during subscription renewal,I switched plans mid-cycle and the proration looks wrong. Can you review billing history for sam.374@mail.test and TICKET-99750?,chat,enterprise,billing,medium
+T-2071,Promo code did not apply at checkout,Checkout rejected my payment twice while renewing free plan. The invoice link sent to morgan.869@acme.io still shows unpaid.,email,free,billing,medium
+T-1938,Question about transferring project ownership,I tried inviting a colleague under our enterprise plan but the invite button stays disabled.,email,enterprise,account,low
+T-1404,Lost package ORD-907738 - need immediate replacement dispatch,My order ORD-907738 has been stuck in 'Label Created' since Monday. Can you check with the carrier and email jamie.432@mail.test?,email,enterprise,shipping,urgent
+T-2183,Follow up on previous message,Still waiting on an update for TICKET-89349. Nothing changed since yesterday.,mobile,enterprise,auth,medium
+T-1329,Urgent customs hold blocking paid express order ORD-450807,The outer carton was crushed and items inside are unusable. I need a replacement shipped urgently for ORD-450807.,email,enterprise,shipping,urgent
+T-1056,Minor typo on the settings page,Since the latest deploy our production workflow is broken. Related order #177558 fails to update status.,email,free,bugs,low
+T-2150,Weird thing happened,"Something looked off when I opened the app today. Not sure what happened, please check T-3308.",email,pro,bugs,low
+T-1103,Question about annual invoice format,I switched plans mid-cycle and the proration looks wrong. Can you review billing history for taylor.20@globex.co and TICKET-18865?,email,pro,billing,low
+T-2103,Weird thing happened,"Something looked off when I opened the app today. Not sure what happened, please check T-7920.",mobile,enterprise,bugs,high
+T-1250,Role permission changes not saving properly,I tried inviting a colleague under our enterprise plan but the invite button stays disabled.,chat,enterprise,account,high
+T-2008,Complete production outage - API returning 503,Since the latest deploy our production workflow is broken. Related order #160760 fails to update status.,web,pro,bugs,urgent
+T-1729,Security breach suspected - revoke API token now,I am completely locked out of my enterprise account after three 2FA retries. Please verify my identity via +91 98747 93935.,email,enterprise,auth,urgent
+T-1013,Mobile app freezes when uploading attachments,We noticed duplicate records after running the sync job overnight. Reach out to our on-call engineer at (908) 449-6016.,web,pro,bugs,high
+T-2105,Follow up on previous message,Still waiting on an update for T-6412. Nothing changed since yesterday.,web,free,billing,medium
+T-1633,Updating VAT number on future invoices,"Hi team, I see two pending charges for $1359.99 on card 4242-2136-8157-3624. Please check ORD-274198 and reply to meera.726@mail.test.",email,free,billing,low
+T-1100,Shipment damaged in transit with broken items,The courier left package #256812 at the wrong building. Please call me at (699) 993-8322 to arrange redelivery.,chat,enterprise,shipping,high
+T-1253,Promo code did not apply at checkout,Checkout rejected my payment twice while renewing pro plan. The invoice link sent to avery.629@mail.test still shows unpaid.,chat,pro,billing,medium
+T-1755,Tooltip flickers slightly on Firefox,"Every time I click Export CSV on T-7536, the tab crashes with an unhandled TypeError. Console logs mention token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIn0.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c.",mobile,enterprise,bugs,low
+T-1247,Cancel enterprise plan and confirm data retention,I tried inviting a colleague under our pro plan but the invite button stays disabled.,email,pro,account,high
+T-1107,Password reset email not arriving,Reset emails sent to chris.174@mail.test never arrive even in spam. I tried from both web and mobile apps.,web,pro,auth,medium
+T-1878,Need invoice copy for order #208619,I switched plans mid-cycle and the proration looks wrong. Can you review billing history for devon.738@globex.co and T-2384?,mobile,free,account,medium
+T-1703,Need to change delivery address for ORD-856768,The outer carton was crushed and items inside are unusable. I need a replacement shipped urgently for ORD-856768.,chat,free,shipping,medium
+T-2157,Follow up on previous message,Still waiting on an update for TICKET-68677. Nothing changed since yesterday.,web,free,auth,high
+T-2068,API token returning 401 unauthorized unexpectedly,Our Okta SSO integration stopped redirecting users. Error mentions invalid audience claim for TICKET-68328.,email,free,auth,high
+T-1285,MFA recovery code not working on mobile,Our Okta SSO integration stopped redirecting users. Error mentions invalid audience claim for T-9440.,email,pro,auth,medium
+T-1658,Charged twice on my credit card for ORD-751160,Please refund the duplicate fee from ORD-751160. We already paid via ACH and I can share the confirmation on +1-781-551-7076.,email,free,billing,high
+T-1737,Setting up session timeout preferences,Our Okta SSO integration stopped redirecting users. Error mentions invalid audience claim for T-666.,mobile,pro,auth,low
+T-1215,Role permission changes not saving properly,Please update the primary account email from jamie.558@example.org to our new shared inbox and keep TICKET-58250 linked.,email,enterprise,account,medium
+T-1655,Dashboard filter resets when refreshing page,"Minor visual bug: the dropdown overlaps the Save button at 1280px width on Chrome. Not blocking, just annoying.",email,free,bugs,medium
+T-1276,Promo code did not apply at checkout,Please refund the duplicate fee from #631316. We already paid via ACH and I can share the confirmation on (563) 569-6078.,email,pro,billing,medium
+T-1659,How to enable two-factor authentication,I am completely locked out of my free account after three 2FA retries. Please verify my identity via +91 95748 32089.,email,free,auth,low
+T-1696,Password reset email not arriving,When I send requests with Bearer utpxqpB1v9H4r2HBAzbMU3veZZYe I immediately get HTTP 401. This started right after rotating credentials for chris.421@globex.co.,email,pro,auth,medium
+T-1728,Search pagination skips page 2 intermittently,The mobile app throws a 500 error whenever I attach a screenshot. Repro account is avery.94@northwind.com.,email,free,bugs,medium
+T-1282,SSO login failing with SAML assertion error,Reset emails sent to riley.68@example.org never arrive even in spam. I tried from both web and mobile apps.,chat,pro,auth,high
+T-1326,Question about transferring project ownership,Please update the primary account email from taylor.724@acme.io to our new shared inbox and keep T-6651 linked.,mobile,pro,auth,low
+T-1692,Dashboard filter resets when refreshing page,"Minor visual bug: the dropdown overlaps the Save button at 1280px width on Chrome. Not blocking, just annoying.",web,free,billing,medium
+T-1608,Tracking number has not updated in 3 days,Two units were missing from the box when it arrived today. Packing ticket references T-6194.,web,pro,shipping,medium
+T-1815,Urgent GDPR deletion request overdue for sam.84@globex.co,Please update the primary account email from sam.84@globex.co to our new shared inbox and keep T-5527 linked.,chat,free,account,urgent
+T-2004,Unable to invite new teammate to workspace,Please update the primary account email from riley.67@globex.co to our new shared inbox and keep T-1066 linked.,chat,free,account,medium
+T-1330,Shipment damaged in transit with broken items,My order ORD-961412 has been stuck in 'Label Created' since Monday. Can you check with the carrier and email alex.244@mail.test?,chat,pro,shipping,high
+T-1895,Refund status check for ORD-924365,Please refund the duplicate fee from ORD-924365. We already paid via ACH and I can share the confirmation on (924) 315-6373.,chat,free,billing,medium
+T-1826,Question about transferring project ownership,Please update the primary account email from riley.939@contoso.net to our new shared inbox and keep TICKET-46995 linked.,email,pro,account,low
+T-1945,Service down for all users in our workspace,"Every time I click Export CSV on TICKET-77067, the tab crashes with an unhandled TypeError. Console logs mention token Bearer T7bv3pbsSQnGEtPQsbFx0RppeSxA.",email,pro,bugs,urgent
+T-1050,Unexpected overage charge on enterprise invoice,Our finance department needs an updated receipt for ORD-135466. Reference ticket TICKET-10742 if helpful. Call me at +91 93664 46010.,chat,enterprise,billing,high
+T-1412,Mobile app freezes when uploading attachments,"Every time I click Export CSV on TICKET-74346, the tab crashes with an unhandled TypeError. Console logs mention token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIn0.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c.",chat,free,bugs,high
+T-1067,Promo code did not apply at checkout,"Hi team, I see two pending charges for $591.00 on card 4242-5896-5262-3848. Please check ORD-385166 and reply to meera.344@contoso.net.",email,enterprise,billing,medium
+T-1486,Card update failed during subscription renewal,"Hi team, I see two pending charges for $1295.00 on card 4242-9059-8746-1044. Please check #633603 and reply to avery.581@acme.io.",email,free,billing,medium
+T-1551,Question about annual invoice format,Checkout rejected my payment twice while renewing enterprise plan. The invoice link sent to avery.590@northwind.com still shows unpaid.,email,enterprise,billing,low
+T-1225,Tracking number has not updated in 3 days,The courier left package #105181 at the wrong building. Please call me at +1-511-276-5320 to arrange redelivery.,email,free,shipping,medium
+T-1563,Search pagination skips page 2 intermittently,"Every time I click Export CSV on TICKET-2699, the tab crashes with an unhandled TypeError. Console logs mention token 2dfb653c76d372fa811917f5b9ba7ad7.",chat,pro,bugs,medium
+T-1337,Cannot reconnect Google OAuth login,Our Okta SSO integration stopped redirecting users. Error mentions invalid audience claim for T-8061.,email,free,auth,medium
+T-2165,Follow up on previous message,Still waiting on an update for T-7687. Nothing changed since yesterday.,email,free,billing,medium
+T-1997,Tooltip flickers slightly on Firefox,"Minor visual bug: the dropdown overlaps the Save button at 1280px width on Chrome. Not blocking, just annoying.",web,pro,bugs,low
+T-1651,Cannot reconnect Google OAuth login,Our Okta SSO integration stopped redirecting users. Error mentions invalid audience claim for T-2786.,mobile,pro,auth,medium
+T-1774,Refund status check for #426523,I switched plans mid-cycle and the proration looks wrong. Can you review billing history for morgan.663@globex.co and TICKET-88972?,email,pro,billing,medium
+T-2063,Express overnight delivery delayed past SLA,Two units were missing from the box when it arrived today. Packing ticket references T-5062.,email,enterprise,shipping,high
+T-2080,Admin privileges unexpectedly revoked for owner,A former contractor still appears as workspace admin. Please remove access right away and confirm via (434) 693-2361.,email,pro,account,high
+T-1537,2FA authenticator code keeps saying invalid,I am completely locked out of my free account after three 2FA retries. Please verify my identity via (287) 782-8700.,email,free,auth,medium
+T-1984,Card update failed during subscription renewal,Please refund the duplicate fee from #386469. We already paid via ACH and I can share the confirmation on (785) 909-1651.,chat,free,billing,high
+T-1819,Mobile app freezes when uploading attachments,"Every time I click Export CSV on TICKET-4874, the tab crashes with an unhandled TypeError. Console logs mention token Bearer GTYJYQ_A9LJWZWa4rCYWhL8Hnsan.",chat,pro,bugs,high
+T-2081,Clarification on pro plan seat pricing,I switched plans mid-cycle and the proration looks wrong. Can you review billing history for morgan.627@mail.test and T-5309?,email,enterprise,bugs,low
+T-1109,Where can I download last quarter's receipt?,"Hi team, I see two pending charges for $1149.50 on card 4242-1567-5660-1267. Please check ORD-651752 and reply to morgan.404@mail.test.",chat,free,billing,medium
+T-1885,Unable to invite new teammate to workspace,Please close the duplicate account associated with jordan.886@acme.io and retain our main profile history.,email,enterprise,account,medium
+T-1927,CSV export drops accented characters,Since the latest deploy our production workflow is broken. Related order #326577 fails to update status.,mobile,free,bugs,medium
+T-1387,Duplicate subscription charge this month,Please refund the duplicate fee from #335715. We already paid via ACH and I can share the confirmation on +91 74348 66572.,mobile,free,auth,high
+T-1468,Urgent customs hold blocking paid express order ORD-500769,The courier left package ORD-500769 at the wrong building. Please call me at (954) 582-2313 to arrange redelivery.,email,pro,shipping,urgent
+T-1358,SSO login failing with SAML assertion error,Our Okta SSO integration stopped redirecting users. Error mentions invalid audience claim for TICKET-44499.,mobile,pro,auth,high
+T-1625,Complete production outage - API returning 503,The mobile app throws a 500 error whenever I attach a screenshot. Repro account is alex.953@acme.io.,email,enterprise,bugs,urgent
+T-1442,Charged twice on my credit card for #526638,"Hi team, I see two pending charges for $460.50 on card 4242-2280-9126-5891. Please check #526638 and reply to riley.896@globex.co.",chat,free,billing,high
+T-1081,Admin privileges unexpectedly revoked for owner,Please update the primary account email from alex.101@contoso.net to our new shared inbox and keep TICKET-65763 linked.,chat,free,account,high
+T-1046,Critical authentication failure blocking production access,Reset emails sent to riley.92@example.org never arrive even in spam. I tried from both web and mobile apps.,chat,enterprise,auth,urgent
+T-2196,Trademark infringement formal complaint,Please escalate this formal trademark notice regarding account avery.648@mail.test to your legal desk.,email,enterprise,other,high
+T-1705,Webhook retry payload has stale timestamp,Since the latest deploy our production workflow is broken. Related order #360529 fails to update status.,mobile,enterprise,bugs,medium
+T-1450,Cannot reconnect Google OAuth login,When I send requests with de413148042447e904c41b2f8a4e7b6d I immediately get HTTP 401. This started right after rotating credentials for avery.621@mail.test.,chat,free,auth,medium
+T-1806,Question about international shipping regions,"Before dispatch, please update the recipient email to ravi.999@acme.io and confirm the express tracking link.",email,enterprise,shipping,low
+T-1807,Cannot reconnect Google OAuth login,I am completely locked out of my pro account after three 2FA retries. Please verify my identity via +91 89698 49351.,chat,pro,auth,medium
+T-1240,Update primary email address on my profile,Please update the primary account email from alex.501@globex.co to our new shared inbox and keep T-1059 linked.,email,free,account,medium
+T-2126,Urgent issue,"Please look into my account right away, things look wrong after the update. Reference ORD-887769.",mobile,free,billing,medium
+T-1754,Lost package ORD-326438 - need immediate replacement dispatch,The outer carton was crushed and items inside are unusable. I need a replacement shipped urgently for ORD-326438.,chat,pro,shipping,urgent
+T-2077,Updating VAT number on future invoices,Please refund the duplicate fee from ORD-666685. We already paid via ACH and I can share the confirmation on +91 89188 72231.,email,pro,billing,low
+T-2120,Weird thing happened,"Something looked off when I opened the app today. Not sure what happened, please check T-6204.",mobile,free,bugs,low
+T-1023,Clarification on pro plan seat pricing,I switched plans mid-cycle and the proration looks wrong. Can you review billing history for taylor.12@mail.test and TICKET-71807?,web,free,billing,low
+T-1379,UI alignment glitch in dark mode footer,We noticed duplicate records after running the sync job overnight. Reach out to our on-call engineer at +91 77440 88119.,chat,enterprise,bugs,low
+T-1057,UI alignment glitch in dark mode footer,"Minor visual bug: the dropdown overlaps the Save button at 1280px width on Chrome. Not blocking, just annoying.",mobile,free,bugs,low
+T-1031,Order ORD-777406 delivered to wrong address,"Before dispatch, please update the recipient email to meera.944@contoso.net and confirm the express tracking link.",web,enterprise,shipping,high
+T-1514,Merge two duplicate user profiles for chris.143@mail.test,"After our plan change, all team roles reset to viewer. We need owner permissions restored for chris.143@mail.test.",email,free,account,medium
+T-1033,Split shipment ETA inquiry for #895702,My order #895702 has been stuck in 'Label Created' since Monday. Can you check with the carrier and email chris.722@example.org?,email,free,shipping,medium
+T-1406,Question about annual invoice format,"Hi team, I see two pending charges for $1580.00 on card 4242-8522-1746-9379. Please check ORD-855861 and reply to taylor.804@mail.test.",chat,free,billing,low
+T-1610,Unauthorized credit card charge detected immediately,I switched plans mid-cycle and the proration looks wrong. Can you review billing history for meera.138@northwind.com and T-641?,email,pro,billing,urgent
+T-1351,Charged twice on my credit card for ORD-249376,"Hi team, I see two pending charges for $1613.00 on card 4242-1664-1482-3690. Please check ORD-249376 and reply to sam.918@example.org.",email,free,billing,high
+T-1552,Setting up session timeout preferences,When I send requests with sk_fake_SdHxFoHmJTRwwsv9fqOWBcZM I immediately get HTTP 401. This started right after rotating credentials for devon.870@example.org.,chat,free,auth,low
+T-1371,Account downgraded to free tier by mistake,"After our plan change, all team roles reset to viewer. We need owner permissions restored for riley.791@globex.co.",chat,free,account,high
+T-1448,Tooltip flickers slightly on Firefox,The mobile app throws a 500 error whenever I attach a screenshot. Repro account is avery.134@acme.io.,chat,pro,bugs,low
+T-1232,Duplicate subscription charge this month,I switched plans mid-cycle and the proration looks wrong. Can you review billing history for jamie.481@mail.test and T-1853?,email,pro,billing,high
+T-1437,Merge two duplicate user profiles for jordan.965@globex.co,Please update the primary account email from jordan.965@globex.co to our new shared inbox and keep T-3469 linked.,web,free,account,medium
+T-1166,Complete production outage - API returning 503,"Minor visual bug: the dropdown overlaps the Save button at 1280px width on Chrome. Not blocking, just annoying.",web,pro,bugs,urgent
+T-1059,Tracking number has not updated in 3 days,The courier left package ORD-133796 at the wrong building. Please call me at (372) 531-5794 to arrange redelivery.,email,pro,shipping,medium
+T-1180,Account hijacked and password changed without consent,Reset emails sent to casey.847@example.org never arrive even in spam. I tried from both web and mobile apps.,email,enterprise,auth,urgent
+T-1611,Complete production outage - API returning 503,We noticed duplicate records after running the sync job overnight. Reach out to our on-call engineer at +1-532-210-1699.,mobile,free,bugs,urgent
+T-1130,Updating VAT number on future invoices,Our finance department needs an updated receipt for ORD-250861. Reference ticket T-7165 if helpful. Call me at (610) 256-2485.,mobile,free,billing,low
+T-1499,How to enable two-factor authentication,Our Okta SSO integration stopped redirecting users. Error mentions invalid audience claim for TICKET-8779.,chat,enterprise,auth,medium
+T-1088,Locked out of my account after password reset,When I send requests with f196a2350266d36d240ea122158278dc I immediately get HTTP 401. This started right after rotating credentials for meera.35@globex.co.,email,free,auth,high
+T-1480,Locked out of my account after password reset,I am completely locked out of my free account after three 2FA retries. Please verify my identity via +91 89802 91910.,web,free,auth,high
+T-1051,Webhook retry payload has stale timestamp,We noticed duplicate records after running the sync job overnight. Reach out to our on-call engineer at +91 90864 11238.,email,enterprise,bugs,medium
+T-1798,Urgent GDPR deletion request overdue for riley.967@mail.test,"After our plan change, all team roles reset to viewer. We need owner permissions restored for riley.967@mail.test.",web,pro,account,urgent
+T-1541,Need to change delivery address for ORD-848054,"Before dispatch, please update the recipient email to nina.26@globex.co and confirm the express tracking link.",web,free,shipping,medium
+T-2030,Double charged thousands of dollars - urgent refund,I switched plans mid-cycle and the proration looks wrong. Can you review billing history for devon.321@globex.co and TICKET-98127?,email,enterprise,billing,urgent
+T-2041,App crashes on export to PDF for large reports,"Every time I click Export CSV on T-1959, the tab crashes with an unhandled TypeError. Console logs mention token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIn0.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c.",email,pro,bugs,high
+T-1562,App crashes on export to PDF for large reports,"Every time I click Export CSV on T-4229, the tab crashes with an unhandled TypeError. Console logs mention token 9e1a543f338dadb330d2f6ad73d635eb.",chat,pro,bugs,high
+T-1638,Payment failed and account shows past due,Checkout rejected my payment twice while renewing free plan. The invoice link sent to alex.210@mail.test still shows unpaid.,chat,free,billing,high
+T-1101,Security breach suspected - revoke API token now,I am completely locked out of my free account after three 2FA retries. Please verify my identity via +91 93847 40753.,email,free,auth,urgent
+T-1196,Service down for all users in our workspace,"Every time I click Export CSV on T-3181, the tab crashes with an unhandled TypeError. Console logs mention token Bearer MBrBTJq2jGHWuZ6kG2sAjIyVu1tO.",email,pro,bugs,urgent
+T-1790,Cannot reconnect Google OAuth login,When I send requests with 931b683a08717ad04bdcd0d6b9ec0fa2 I immediately get HTTP 401. This started right after rotating credentials for ravi.878@mail.test.,chat,enterprise,auth,medium
+T-1787,How to export profile data before cleanup,I tried inviting a colleague under our free plan but the invite button stays disabled.,chat,free,account,low
+T-1475,Refund status check for #226083,Please refund the duplicate fee from #226083. We already paid via ACH and I can share the confirmation on +91 87860 62621.,chat,free,billing,medium
+T-1922,Service down for all users in our workspace,"Every time I click Export CSV on TICKET-24460, the tab crashes with an unhandled TypeError. Console logs mention token fa622b586f40eae6399883c8ac586804.",web,pro,bugs,urgent
+T-1635,Password reset email not arriving,Our Okta SSO integration stopped redirecting users. Error mentions invalid audience claim for TICKET-14087.,chat,free,billing,medium
+T-1325,Urgent GDPR deletion request overdue for chris.348@contoso.net,Please update the primary account email from chris.348@contoso.net to our new shared inbox and keep T-9762 linked.,email,pro,account,urgent
+T-1199,Data sync stuck at 80 percent since morning,Since the latest deploy our production workflow is broken. Related order ORD-323415 fails to update status.,web,enterprise,bugs,high
+T-1110,Promo code did not apply at checkout,Checkout rejected my payment twice while renewing free plan. The invoice link sent to nina.104@globex.co still shows unpaid.,chat,free,billing,medium
+T-1502,Data sync stuck at 80 percent since morning,Since the latest deploy our production workflow is broken. Related order ORD-594052 fails to update status.,email,free,bugs,high
+T-1417,Card update failed during subscription renewal,Please refund the duplicate fee from ORD-851555. We already paid via ACH and I can share the confirmation on (465) 876-9953.,web,enterprise,billing,medium
+T-1298,Where can I download last quarter's receipt?,Our finance department needs an updated receipt for #179460. Reference ticket T-5365 if helpful. Call me at (579) 711-5919.,email,pro,billing,low
+T-2049,Tracking number has not updated in 3 days,"Before dispatch, please update the recipient email to nina.366@globex.co and confirm the express tracking link.",email,free,shipping,medium
+T-1669,Account downgraded to free tier by mistake,Please close the duplicate account associated with sam.372@mail.test and retain our main profile history.,chat,free,account,high
+T-1085,Cannot reconnect Google OAuth login,I am completely locked out of my enterprise account after three 2FA retries. Please verify my identity via +1-492-632-1209.,web,enterprise,auth,medium
+T-1513,Shipment damaged in transit with broken items,"Before dispatch, please update the recipient email to chris.156@acme.io and confirm the express tracking link.",email,pro,shipping,high
+T-1436,Package arrived missing packing slip,"Before dispatch, please update the recipient email to chris.91@mail.test and confirm the express tracking link.",chat,enterprise,shipping,medium
+T-2027,Role permission changes not saving properly,I tried inviting a colleague under our enterprise plan but the invite button stays disabled.,email,enterprise,account,medium
+T-1203,Update primary email address on my profile,A former contractor still appears as workspace admin. Please remove access right away and confirm via +1-465-510-4609.,mobile,free,account,low
+T-1676,CSV export drops accented characters,"Every time I click Export CSV on TICKET-8996, the tab crashes with an unhandled TypeError. Console logs mention token Bearer 3wYChBqXGSvV4CEbe7HfWDQl3Rst.",email,enterprise,bugs,medium
+T-2087,Role permission changes not saving properly,I tried inviting a colleague under our pro plan but the invite button stays disabled.,email,pro,account,medium
+T-1219,Security breach suspected - revoke API token now,I am completely locked out of my pro account after three 2FA retries. Please verify my identity via (412) 600-2649.,chat,pro,auth,urgent
+T-1451,Lost package #163787 - need immediate replacement dispatch,The outer carton was crushed and items inside are unusable. I need a replacement shipped urgently for #163787.,email,free,shipping,urgent
+T-1700,Split shipment ETA inquiry for ORD-427015,"Before dispatch, please update the recipient email to chris.730@example.org and confirm the express tracking link.",web,enterprise,shipping,medium
+T-1091,Charged twice on my credit card for ORD-603268,"Hi team, I see two pending charges for $332.50 on card 4242-8978-2783-3879. Please check ORD-603268 and reply to taylor.760@contoso.net.",chat,enterprise,billing,high
+T-1697,Setting up session timeout preferences,Our Okta SSO integration stopped redirecting users. Error mentions invalid audience claim for TICKET-63107.,email,free,auth,low
+T-1578,Double charged thousands of dollars - urgent refund,Our finance department needs an updated receipt for ORD-752215. Reference ticket TICKET-71512 if helpful. Call me at +91 96504 85672.,mobile,pro,billing,urgent
+T-1641,Package arrived missing packing slip,The courier left package ORD-573415 at the wrong building. Please call me at (871) 927-1432 to arrange redelivery.,email,free,shipping,medium
+T-1423,Unexpected overage charge on enterprise invoice,Please refund the duplicate fee from ORD-821618. We already paid via ACH and I can share the confirmation on +91 91626 83997.,email,free,billing,high
+T-1727,UI alignment glitch in dark mode footer,Since the latest deploy our production workflow is broken. Related order ORD-830887 fails to update status.,email,pro,bugs,low
+T-1419,Wrong high-value pallet shipped to wrong city,Two units were missing from the box when it arrived today. Packing ticket references T-910.,chat,enterprise,shipping,urgent
+T-1418,How to change workspace display name,Please update the primary account email from devon.167@example.org to our new shared inbox and keep TICKET-45496 linked.,email,pro,account,low
+T-1427,Requesting carrier options for bulk orders,My order ORD-976288 has been stuck in 'Label Created' since Monday. Can you check with the carrier and email alex.998@globex.co?,chat,enterprise,shipping,low
+T-1731,App crashes on export to PDF for large reports,"Minor visual bug: the dropdown overlaps the Save button at 1280px width on Chrome. Not blocking, just annoying.",email,pro,bugs,high
+T-1202,Tracking number has not updated in 3 days,The outer carton was crushed and items inside are unusable. I need a replacement shipped urgently for ORD-211532.,chat,free,shipping,medium
+T-1019,Charged twice on my credit card for #993744,Please refund the duplicate fee from #993744. We already paid via ACH and I can share the confirmation on (461) 882-1153.,email,pro,billing,high
+T-1710,500 internal server error on analytics endpoint,Since the latest deploy our production workflow is broken. Related order ORD-976991 fails to update status.,web,pro,bugs,high
+T-1455,How long does standard ground delivery take?,My order #620797 has been stuck in 'Label Created' since Monday. Can you check with the carrier and email riley.853@acme.io?,chat,enterprise,auth,low
+T-1041,Service down for all users in our workspace,Since the latest deploy our production workflow is broken. Related order ORD-759580 fails to update status.,chat,free,bugs,urgent
+T-1892,Charged twice on my credit card for ORD-982796,"Hi team, I see two pending charges for $101.99 on card 4242-5615-2643-6189. Please check ORD-982796 and reply to jamie.630@mail.test.",email,free,billing,high
